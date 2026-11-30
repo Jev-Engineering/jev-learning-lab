@@ -7,9 +7,11 @@ A self-contained Jupyter course prepared for the CompleteTech LLC learning colle
 42 lessons, 50 executable code cells, 42 exercises with hints, and an end-to-end capstone.
 The notebook adapts earlier JEV work into original teaching examples and adds new applications.
 
-**Open `JEV_Learning_Lab.ipynb` to learn and run code. Open `JEV_Learning_Lab.html` to read
-its saved outputs without installing Jupyter.** The notebook does not depend on adjacent Python
-files; the helper runtime is embedded and also supplied separately for reuse.
+Choose the [Jupyter notebook](JEV_Learning_Lab.ipynb) to run the lessons, or download and open the [HTML edition](JEV_Learning_Lab.html) in your browser to read the saved outputs. The notebook embeds its helper runtime and also ships it separately for reuse.
+
+- [Run the course offline](#start-offline) to work through the examples without a key.
+- [Browse the lesson map](#course-map) to find a topic.
+- [Review the verification evidence](#verify-and-inspect-evidence) before comparing offline and live results.
 
 ## CompleteTech branding
 
