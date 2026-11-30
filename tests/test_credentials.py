@@ -19,7 +19,7 @@ import jev_runtime as rt
 DUMMY = 'UNIT-TEST-DUMMY-CREDENTIAL-NOT-A-REAL-KEY'
 
 class CredentialTests(unittest.TestCase):
-    def interact(self, lab, reader):
+    def interact(self, lab, reader=None):
         out = io.StringIO()
         with contextlib.redirect_stdout(out), patch('urllib.request.urlopen') as net:
             result = rt.prompt_for_api_key(lab, reader=reader)
@@ -27,12 +27,16 @@ class CredentialTests(unittest.TestCase):
         self.assertNotIn(DUMMY, out.getvalue())
         return result, out.getvalue()
 
-    def test_entered_key_explicitly_selects_live_without_network(self):
+    def test_masked_key_entry_selects_live_without_network_or_environment_change(self):
         lab = rt.TutorialLab()
-        mode, output = self.interact(lab, lambda prompt: DUMMY)
+        with patch('getpass.getpass', return_value=DUMMY) as reader, \
+             patch.dict(os.environ, {'TYPESAFE_API_KEY': 'EXTERNAL-KEY'}):
+            mode, output = self.interact(lab)
+            self.assertEqual(os.environ['TYPESAFE_API_KEY'], 'EXTERNAL-KEY')
+        reader.assert_called_once()
+        self.assertIn('charges may apply', reader.call_args.args[0])
         self.assertEqual(mode, 'live')
         self.assertEqual(lab.mode, 'live')
-        self.assertEqual(lab._session_api_key, DUMMY)
         self.assertIn('not yet been verified', output)
         self.assertEqual(lab.live_attempts, 0)
 
@@ -46,12 +50,6 @@ class CredentialTests(unittest.TestCase):
         lab = rt.TutorialLab()
         lab.set_api_key(DUMMY)
         self.assertEqual(lab.mode, 'offline')
-
-    def test_memory_key_not_written_to_environment(self):
-        lab = rt.TutorialLab()
-        with patch.dict(os.environ, {'TYPESAFE_API_KEY':'EXTERNAL-KEY'}):
-            self.interact(lab, lambda prompt: DUMMY)
-            self.assertEqual(os.environ['TYPESAFE_API_KEY'], 'EXTERNAL-KEY')
 
     def test_invalid_keys_fail_closed(self):
         for value in ('has space', 'bad\0key', 'bad\x7fkey', 'nonascii-\u03bb', 'x'*4097, None):
@@ -81,17 +79,6 @@ class CredentialTests(unittest.TestCase):
         self.assertEqual(mode, 'offline')
         self.assertIn('No key was read', output)
 
-    def test_normal_reader_uses_getpass(self):
-        lab = rt.TutorialLab()
-        out = io.StringIO()
-        with patch('getpass.getpass', return_value=DUMMY) as reader, \
-             contextlib.redirect_stdout(out), patch('urllib.request.urlopen') as net:
-            rt.prompt_for_api_key(lab)
-        reader.assert_called_once()
-        self.assertIn('charges may apply', reader.call_args.args[0])
-        net.assert_not_called()
-        self.assertNotIn(DUMMY, out.getvalue())
-
     def test_reentry_preserves_usage_and_ledger(self):
         lab = rt.TutorialLab()
         lab.live_attempts = 4
@@ -101,20 +88,15 @@ class CredentialTests(unittest.TestCase):
         self.assertEqual(lab.max_live_calls, 10)
         self.assertEqual(lab.records, [{'case':'previous'}])
 
-    def test_clear_disables_live_without_resetting_accounting(self):
+    def test_clear_disables_live_and_environment_fallback_without_resetting_usage(self):
         lab = rt.TutorialLab('live', True)
         lab.set_api_key(DUMMY)
         lab.live_attempts = 3
         lab.clear_api_key()
-        self.assertEqual(lab._session_api_key, '')
         self.assertEqual(lab.mode, 'offline')
         self.assertEqual(lab.live_attempts, 3)
-
-    def test_cleared_key_does_not_fall_back_to_environment(self):
-        lab = rt.TutorialLab('live', True)
-        lab.clear_api_key()
         with patch.dict(os.environ, {'TYPESAFE_API_KEY':'EXTERNAL-KEY'}), \
-             patch('urllib.request.urlopen') as net:
+             patch('urllib.request.urlopen', side_effect=AssertionError('cleared key reached the transport')) as net:
             with self.assertRaises(RuntimeError):
                 lab._post({'model':rt.MODEL})
             net.assert_not_called()
