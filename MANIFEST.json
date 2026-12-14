@@ -24,16 +24,16 @@
       "bytes": 9978
     },
     "SOURCES.md": {
-      "sha256": "06569b25666c15919ed15970af0c92ce707128db767d71f70488ee44dba36a98",
-      "bytes": 5050
+      "sha256": "00f9ce5d94d33a4c333f436f128fe68cfd31b72ce86da863c0e72395ac1361a4",
+      "bytes": 5057
     },
     "START_HERE.md": {
       "sha256": "49c4df5e8233bc87b88a4468c33fbb649e900db0f2e807ecba00253fb137f60e",
       "bytes": 1386
     },
     "assets/brand-profile.json": {
-      "sha256": "6285809ada6c3ec32b96fff1774906efbb969a3a1c0febe4ec680d86391c96c6",
-      "bytes": 975
+      "sha256": "83559b6ca1326d2ca4b7ed648349d517b009207b41ad35bdcdc77d5304707f91",
+      "bytes": 978
     },
     "assets/completetech_logo.jpg": {
       "sha256": "69d3535a5b677a56d4ff89e9eccbe94525f8690c426ff75c4d56fbeb3da3e3d1",
@@ -60,8 +60,8 @@
       "bytes": 399
     },
     "provenance.json": {
-      "sha256": "a6bd8af59ae7e325078b069bd7f6886c77e8b7b656f311f085a632abfd6ea1c1",
-      "bytes": 2061
+      "sha256": "1f596c3653ea1a7434a76f233c105572d05bb7c09daa3b91ce419eabb00ac59b",
+      "bytes": 2062
     },
     "requirements-dev.txt": {
       "sha256": "77a6e34eb8c55dd371b03f5d25c8c92af224520b1117bd7d696d1886d7f5eddd",
