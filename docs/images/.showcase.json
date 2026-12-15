@@ -1,0 +1,158 @@
+{
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "description": "Run a self-contained Jupyter course on auditable Jev agents with 42 lessons and offline fixtures.",
+   "icon_sha256": "3a7bc4ab42f2c05bf4bab7d77c92b36acf7e73ff1c356d8342f8c8bfc287ff30",
+   "language": "HTML",
+   "license": "MIT",
+   "override_sha256": "c715a2c44813f96422414a9c69b7464c35d0047dd6093dbf11713ae81136ed4a",
+   "owner": "Jev-Engineering",
+   "repo": "jev-learning-lab",
+   "topics": [
+    "ai-agent",
+    "ai-agents",
+    "complete-tech",
+    "education",
+    "html",
+    "jev",
+    "jupyter",
+    "jupyter-notebook",
+    "tutorial",
+    "workspace"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "bfbc8860c271262bbed119316c301e81edd2151b050425db9a680ef13bbb0856"
+   },
+   "docs/images/banner.png": {
+    "sha256": "58a29752519536d24899d1737f62b150ba34195d0fd14a98b968f4fbb7a70e83"
+   },
+   "docs/images/card.svg": {
+    "sha256": "f1aa44cc4c5b094602e8bf092ed07c2fee1db9b65db004e901b8f7c2cae617da"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "85c0729d42844f4b62e1881a94e9ce7ed413f1da2d599c8318a7df57f117a433",
+ "inputs": {
+  "description": "Run a self-contained Jupyter course on auditable Jev agents with 42 lessons and offline fixtures.",
+  "icon_sha256": "3a7bc4ab42f2c05bf4bab7d77c92b36acf7e73ff1c356d8342f8c8bfc287ff30",
+  "language": "HTML",
+  "license": "MIT",
+  "override_sha256": "c715a2c44813f96422414a9c69b7464c35d0047dd6093dbf11713ae81136ed4a",
+  "owner": "Jev-Engineering",
+  "repo": "jev-learning-lab",
+  "topics": [
+   "ai-agent",
+   "ai-agents",
+   "complete-tech",
+   "education",
+   "html",
+   "jev",
+   "jupyter",
+   "jupyter-notebook",
+   "tutorial",
+   "workspace"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 108276,
+   "chips": [
+    {
+     "box": [
+      520,
+      240.2,
+      64.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Jev"
+    },
+    {
+     "box": [
+      596.1,
+      240.2,
+      79.7,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "HTML"
+    },
+    {
+     "box": [
+      687.9,
+      240.2,
+      91.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "readme",
+     "text": "Offline"
+    },
+    {
+     "box": [
+      791.4,
+      240.2,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "85c0729d42844f4b62e1881a94e9ce7ed413f1da2d599c8318a7df57f117a433",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1383050642,
+   "scale": 2,
+   "sha256": "58a29752519536d24899d1737f62b150ba34195d0fd14a98b968f4fbb7a70e83"
+  },
+  "card.svg": {
+   "bytes": 17661,
+   "fingerprint": "85c0729d42844f4b62e1881a94e9ce7ed413f1da2d599c8318a7df57f117a433",
+   "repository_id": 1383050642,
+   "sha256": "f1aa44cc4c5b094602e8bf092ed07c2fee1db9b65db004e901b8f7c2cae617da"
+  }
+ },
+ "provenance": {
+  "fingerprint": "85c0729d42844f4b62e1881a94e9ce7ed413f1da2d599c8318a7df57f117a433",
+  "first_run_at": "2026-12-15T11:09:40Z",
+  "last_changed_at": "2026-12-15T11:09:40Z",
+  "last_run_at": "2026-12-15T11:09:40Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "Jev-Engineering/jev-learning-lab",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

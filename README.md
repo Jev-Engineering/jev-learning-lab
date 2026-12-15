@@ -1,7 +1,41 @@
-<p align="center"><img src="assets/banner.jpg" alt="An isometric open notebook with lesson steps leading through a verification checkmark gate and a cube node into a trail of audit record cards." width="100%"></p>
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="jev-learning-lab by Jev Engineering" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**Jev Engineering** · [All repositories](https://github.com/Jev-Engineering) · [Contributing](https://github.com/Jev-Engineering/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Jev-Engineering/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
 
 # JEV Learning Lab
-## From typed decisions to auditable agents
+
+<!-- showcase:badges:start -->
+![Language HTML](https://img.shields.io/badge/language-HTML-E551BA)
+![Type Workspace](https://img.shields.io/badge/type-Workspace-F386A1)
+![License MIT](https://img.shields.io/badge/license-MIT-64748B)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=07ca7dc5086bb04fb2ffac00f1ad19c745660da4589c00c469211eaaf13b53f0 -->
+**Run a self-contained Jupyter course on auditable Jev agents with 42 lessons and offline fixtures.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+## Install
+
+```bash
+pip install -r requirements.txt
+```
+
+## Notes
+
+### From typed decisions to auditable agents
 
 A self-contained Jupyter course prepared for the CompleteTech LLC learning collection.
 42 lessons, 50 executable code cells, 42 exercises with hints, and an end-to-end capstone.
@@ -13,13 +47,13 @@ Choose the [Jupyter notebook](JEV_Learning_Lab.ipynb) to run the lessons, or dow
 - [Browse the lesson map](#course-map) to find a topic.
 - [Review the verification evidence](#verify-and-inspect-evidence) before comparing offline and live results.
 
-## CompleteTech branding
+### CompleteTech branding
 
 The original CompleteTech logo, blue/navy palette, and “Innovation at Every Integration”
 tagline are applied. The notebook embeds the logo directly; it remains standalone.
 Source hashes and asset-rights notes are in `BRANDING.md` and `assets/brand-profile.json`.
 
-## Start offline
+### Start offline
 
 The distributed notebook is already executed. No API key is needed to read it or run its default
 mode. On Windows, macOS, or Linux with Python 3.10 or newer:
@@ -51,7 +85,7 @@ An existing Jupyter or VS Code notebook environment also works. Use **Restart Ke
 All** for the complete progression. At Setup C, press Enter in the masked box to stay offline. The runtime and examples use Python's standard library;
 Matplotlib is optional, and the evaluation lesson prints its numeric results without it.
 
-## Course map
+### Course map
 
 | Lessons | Focus |
 |---|---|
@@ -65,7 +99,7 @@ Matplotlib is optional, and the evaluation lesson prints its numeric results wit
 Every lesson states the learning objective, the model/code boundary, a runnable example, an
 exercise, and a solution direction. A linked table of contents and source notes are included.
 
-## What offline results mean
+### What offline results mean
 
 **All saved model-shaped answers are author-written fixtures, not live JEV responses.** They
 exercise schemas, policies, games, and evaluation plumbing. They do not measure JEV accuracy,
@@ -77,7 +111,7 @@ No Discord action, GitHub change, machine actuation, Factorio connection, extern
 resource deployment, or purchase occurs. The notebook contains reduced-scope simulations, not
 complete copies of the earlier applications. The PLC material is simulation only.
 
-## Enable deliberate live experiments
+### Enable deliberate live experiments
 
 Run **Setup C — enter your API key**. A masked box appears below the cell. Paste your
 TypeSafe API key and press Enter. Providing a key explicitly selects live mode for the lesson
@@ -119,7 +153,7 @@ packaging. `requirements-sdk-optional.txt` records that reference version. Optio
 provider bill. It is disabled by default and is not a completed MIPRO/GEPA integration. JEV is the
 typed evaluator, not assumed to be a generic text-generation provider.
 
-## Verify and inspect evidence
+### Verify and inspect evidence
 
 See `verification.json` for the exact Python version and fresh test counts for this refresh. Run the built-in unittest suite:
 
@@ -149,7 +183,7 @@ Run `python src/verify_key_prompt.py` to repeat the native-input protocol check 
 No real credential or provider request is used. These checks
 verify implementation mechanics, not JEV model quality or provider authentication.
 
-## Package contents
+### Package contents
 
 - `JEV_Learning_Lab.ipynb`: complete executed notebook, standalone.
 - `JEV_Learning_Lab.html`: readable edition with saved outputs and embedded chart.
@@ -166,7 +200,7 @@ verify implementation mechanics, not JEV model quality or provider authenticatio
 - `requirements*.txt`: notebook/development tools and optional SDK recipe.
 - `MANIFEST.json`: package file hashes, excluding itself; integrity inventory, not a signature.
 
-## Sharing and deployment boundaries
+### Sharing and deployment boundaries
 
 Do not share notebooks containing private request/response text. Clearing an API key is not
 sufficient: clear outputs and inspect source cells, receipts, and logs too. The optional local
@@ -180,3 +214,21 @@ material, not an official TypeSafe product or an endorsement by TypeSafe AI or D
 ## License
 
 Code and documentation are released under the [MIT License](LICENSE).
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
