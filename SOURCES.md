@@ -31,8 +31,8 @@ Related vendor cookbooks:
 | Project | What this course revisits | Scope boundary |
 |---|---|---|
 | [jev-harness](https://github.com/CompleteDotTech/jev-harness) | Narrow proposal review, evidence-only decisions, routing, bound receipts | Independent community work; no host execution implemented here |
-| [jev-factorio-agent](https://github.com/CompleteDotTech/jev-factorio-agent) | Macro skills, stable goals, candidate filtering, observations, verification | Original toy simulations; no RCON, native save, or verified rocket launch |
-| [paper-package](https://github.com/CompleteDotTech/paper-package) | Entity/relation judgments, question comparison, reproducible evidence | Does not rerun or restate its empirical datasets and results |
+| [jev-factorio-agent](https://github.com/jevplay-games/jev-factorio-agent) | Macro skills, stable goals, candidate filtering, observations, verification | Original toy simulations; no RCON, native save, or verified rocket launch |
+| [paper-package](https://github.com/Jev-Engineering/paper-package) | Entity/relation judgments, question comparison, reproducible evidence | Does not rerun or restate its empirical datasets and results |
 | [DSPy](https://github.com/stanfordnlp/dspy) | Candidate-question proposal using a separate generative model | Optional API recipe; not installed or live-tested during packaging |
 
 **Prior user artifacts consulted:** `jev-plc-conveyor.json` (snapshot and latch/reset semantics),
@@ -60,9 +60,9 @@ through the connected GitHub reader. Original logo bytes were recovered from the
 `69d3535a5b677a56d4ff89e9eccbe94525f8690c426ff75c4d56fbeb3da3e3d1`.
 Profile source blob: `d4c1b199c11f635fd164efe54dc9e1436a917a17`.
 
-- https://github.com/CompleteTech-LLC/build-ai-skills-in-6-steps/blob/main/assets/brand-profile.json
-- https://github.com/CompleteTech-LLC/build-ai-skills-in-6-steps/blob/main/assets/completetech_logo.jpg
-- https://github.com/CompleteTech-LLC/agentic-delivery-skill/blob/main/BRAND_ASSETS.md
+- https://github.com/CompleteTech-Skills/build-ai-skills-in-6-steps/blob/main/assets/brand-profile.json
+- https://github.com/CompleteTech-Skills/build-ai-skills-in-6-steps/blob/main/assets/completetech_logo.jpg
+- https://github.com/CompleteTech-Skills/agentic-delivery-skill/blob/main/BRAND_ASSETS.md
 - https://docs.python.org/3/library/getpass.html
 - https://jupyter-client.readthedocs.io/en/stable/messaging.html#messages-on-the-stdin-router-dealer-channel
 - https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20List.html#Password

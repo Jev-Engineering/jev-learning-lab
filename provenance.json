@@ -11,12 +11,12 @@
       "git_blob_sha": "6ab51cbf18ce75e2ae90c702168dec7c2773e737"
     },
     {
-      "repository": "CompleteDotTech/jev-factorio-agent",
+      "repository": "jevplay-games/jev-factorio-agent",
       "path": "README.md",
       "git_blob_sha": "c050785661c22874315e7ae963de7ceebe3a49a3"
     },
     {
-      "repository": "CompleteDotTech/paper-package",
+      "repository": "Jev-Engineering/paper-package",
       "path": "README.md",
       "git_blob_sha": "a6afcbd988d12efc0bf17faf21a40d9977abcdaa"
     },
@@ -45,7 +45,7 @@
     ],
     "all_42_lesson_code_cells_preserved": true,
     "branding": {
-      "repository": "CompleteTech-LLC/build-ai-skills-in-6-steps",
+      "repository": "CompleteTech-Skills/build-ai-skills-in-6-steps",
       "profile_path": "assets/brand-profile.json",
       "profile_blob_sha": "d4c1b199c11f635fd164efe54dc9e1436a917a17",
       "logo_path": "assets/completetech_logo.jpg",
